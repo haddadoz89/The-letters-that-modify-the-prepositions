@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسابقة الحروف الناسخة</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <div id="quiz-container">
+        <div id="game-screen">
+            <h1>مسابقة الحروف الناسخة</h1>
+            <div class="stats">
+                <div>السؤال: <span id="current-question-num">1</span> / <span id="total-questions-num">5</span></div>
+                <div id="score-display">النقاط: 0</div>
+            </div>
+            
+            <div id="question-box">
+                <p id="question-text">جاري تحميل السؤال...</p>
+                <div class="options-grid" id="options-container">
+                </div>
+            </div>
+        </div>
+        <div id="result-screen">
+            <h2 class="result-title">انتهت المسابقة!</h2>
+            <div class="final-score" id="final-points">0</div>
+            <p id="feedback-text"></p>
+            <button id="restart-btn" onclick="resetGame()">العب مرة أخرى</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
